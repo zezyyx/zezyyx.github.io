@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>重生细胞 - 个人游戏博客</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧬</text></svg>">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">重生细胞<span class="logo-sub">博客</span></a>
+            <ul class="nav-links">
+                <li><a href="#home"><i class="fas fa-home"></i> 首页</a></li>
+                <li><a href="#about"><i class="fas fa-info-circle"></i> 游戏介绍</a></li>
+                <li><a href="#tips"><i class="fas fa-lightbulb"></i> 游戏技巧</a></li>
+                <li><a href="#builds"><i class="fas fa-cogs"></i> 流派推荐</a></li>
+                <li><a href="#gallery"><i class="fas fa-images"></i> 游戏图鉴</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> 联系我</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容区 -->
+    <main class="container">
+        <!-- 英雄区域 -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">重生细胞<span class="highlight">Dead Cells</span></h1>
+                <p class="hero-subtitle">一款RogueVania类型的动作平台游戏，探索不断变化的城堡，击败强大的守卫</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <i class="fas fa-skull-crossbones"></i>
+                        <span>死亡次数：<strong id="deathCount">0</strong></span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-trophy"></i>
+                        <span>细胞收集：<strong id="cellCount">0</strong></span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-clock"></i>
+                        <span>游戏时长：<strong id="playTime">0</strong>小时</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="pixel-art"></div>
+            </div>
+        </section>
+
+        <!-- 游戏介绍 -->
+        <section id="about" class="section">
+            <h2 class="section-title"><i class="fas fa-gamepad"></i> 游戏介绍</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p><strong>《重生细胞》</strong>是一款将Roguelike与Metroidvania特点相结合的2D平台动作游戏。游戏中并无检查点，玩家将体验魂味战斗，一路挑战诸多守卫，在杀戮与死亡的反复轮回中探索一座房间不断变化的巨大城堡。</p>
+                    <p>游戏背景设定在一个被瘟疫笼罩的岛屿上，玩家扮演一具可以不断重生的细胞体，通过一次又一次的死亡与重生，逐渐探索城堡的秘密，击败强大的敌人，最终找到瘟疫的源头。</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-redo"></i>
+                            <h3>永久死亡</h3>
+                            <p>每次死亡都意味着重新开始，但也会保留部分进度</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-map"></i>
+                            <h3>随机地图</h3>
+                            <p>每次游戏都会生成不同的地图，充满新鲜感</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-fist-raised"></i>
+                            <h3>多样战斗</h3>
+                            <p>丰富的武器和技能组合，打造自己的战斗风格</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="gameplay-card">
+                        <div class="card-header">当前游戏进度</div>
+                        <div class="card-body">
+                            <div class="progress-item">
+                                <span>主线完成度</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 65%"></div>
+                                </div>
+                                <span>65%</span>
+                            </div>
+                            <div class="progress-item">
+                                <span>武器收集</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 80%"></div>
+                                </div>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-item">
+                                <span>BOSS击败</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 45%"></div>
+                                </div>
+                                <span>45%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 游戏技巧 -->
+        <section id="tips" class="section dark-section">
+            <h2 class="section-title"><i class="fas fa-lightbulb"></i> 游戏技巧</h2>
+            <div class="tips-container">
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>盾牌格挡</h3>
+                    <p>掌握盾牌格挡时机可以无伤抵挡攻击并造成敌人晕眩，这是高难度游戏的关键技巧。</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-dna"></i>
+                    </div>
+                    <h3>细胞管理</h3>
+                    <p>在返回基地前尽量不死亡，将收集的细胞用于永久解锁，优先解锁重要武器和技能。</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>路线规划</h3>
+                    <p>不同路线有不同敌人和奖励，根据当前装备选择合适路线，优先前往有卷轴的区域。</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>属性专注</h3>
+                    <p>将卷轴集中加到一个属性上，可以大幅提高伤害输出，而不是均衡分配。</p>
+                </div>
+            </div>
+            
+            <!-- 整合的随机技巧区域 -->
+            <div class="random-tip-container">
+                <div class="random-tip-header">
+                    <h3><i class="fas fa-random"></i> 随机游戏技巧</h3>
+                    <button class="btn-primary" id="randomTipBtn">
+                        <i class="fas fa-redo"></i> 获取新技巧
+                    </button>
+                </div>
+                <div class="random-tip-content" id="randomTip">
+                    <div class="tip-icon-large">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <div class="tip-text-container">
+                        <p id="tipText">点击上方按钮获取随机游戏技巧，每次都会显示不同的游戏提示和技巧。</p>
+                        <div class="tip-stats">
+                            <span><i class="fas fa-history"></i> 已生成技巧：<strong id="tipCount">0</strong></span>
+                            <span><i class="fas fa-star"></i> 今日已用：<strong id="todayTips">0</strong></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tip-categories">
+                    <span class="category-tag active" data-category="all">全部</span>
+                    <span class="category-tag" data-category="combat">战斗技巧</span>
+                    <span class="category-tag" data-category="progression">进度管理</span>
+                    <span class="category-tag" data-category="equipment">装备选择</span>
+                    <span class="category-tag" data-category="boss">BOSS战</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 流派推荐 -->
+        <section id="builds" class="section">
+            <h2 class="section-title"><i class="fas fa-cogs"></i> 流派推荐</h2>
+            <div class="builds-container">
+                <div class="build-tabs">
+                    <button class="build-tab active" data-build="survival">生存流</button>
+                    <button class="build-tab" data-build="tactics">战术流</button>
+                    <button class="build-tab" data-build="brutality">暴虐流</button>
+                </div>
+                <div class="build-content active" id="survival">
+                    <div class="build-info">
+                        <h3>生存流 <span class="build-tag">高防御</span></h3>
+                        <p>以高生命值和强大控制能力为特点，使用重型武器和盾牌，适合新手玩家。</p>
+                        <ul>
+                            <li><strong>核心武器</strong>: 巨镰、战争长矛、盾牌</li>
+                            <li><strong>核心技能</strong>: 巨人口哨、震撼手雷</li>
+                            <li><strong>变异推荐</strong>: 不屈、重整旗鼓、吸收</li>
+                            <li><strong>优点</strong>: 容错率高，控制能力强，生存能力极强</li>
+                        </ul>
+                    </div>
+                    <div class="build-image survival-img"></div>
+                </div>
+                <div class="build-content" id="tactics">
+                    <div class="build-info">
+                        <h3>战术流 <span class="build-tag">远程输出</span></h3>
+                        <p>专注于远程攻击和技能伤害，保持安全距离消灭敌人，需要较好的走位。</p>
+                        <ul>
+                            <li><strong>核心武器</strong>: 爆炸十字弓、魔法弓、电鞭</li>
+                            <li><strong>核心技能</strong>: 捕兽夹、藤蔓手雷、箭塔</li>
+                            <li><strong>变异推荐</strong>: 支援、宁静、猎手本能</li>
+                            <li><strong>优点</strong>: 安全距离输出，技能伤害高，清怪效率高</li>
+                        </ul>
+                    </div>
+                    <div class="build-image tactics-img"></div>
+                </div>
+                <div class="build-content" id="brutality">
+                    <div class="build-info">
+                        <h3>暴虐流 <span class="build-tag">近战爆发</span></h3>
+                        <p>强调近战爆发和持续输出，快速解决战斗，适合喜欢激进打法的玩家。</p>
+                        <ul>
+                            <li><strong>核心武器</strong>: 施虐者匕首、油刀、怨恨之刃</li>
+                            <li><strong>核心技能</strong>: 集束手雷、火焰喷射、药剂</li>
+                            <li><strong>变异推荐</strong>: 狂乱、肾上腺素、开放性伤口</li>
+                            <li><strong>优点</strong>: 爆发伤害高，攻击速度快，战斗节奏快</li>
+                        </ul>
+                    </div>
+                    <div class="build-image brutality-img"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 游戏图鉴 -->
+        <section id="gallery" class="section dark-section">
+            <h2 class="section-title"><i class="fas fa-images"></i> 游戏图鉴</h2>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <div class="gallery-img weapon-img"></div>
+                    <div class="gallery-info">
+                        <h3>武器收集</h3>
+                        <p>游戏中包含上百种武器，每种都有独特的攻击方式和效果。</p>
+                        <button class="btn-secondary view-more" data-type="weapons">查看详情</button>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img enemy-img"></div>
+                    <div class="gallery-info">
+                        <h3>敌人图鉴</h3>
+                        <p>多种多样的敌人类型，每种都有不同的攻击模式和弱点。</p>
+                        <button class="btn-secondary view-more" data-type="enemies">查看详情</button>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img boss-img"></div>
+                    <div class="gallery-info">
+                        <h3>BOSS战</h3>
+                        <p>挑战强大的BOSS，每个BOSS都有独特的战斗机制。</p>
+                        <button class="btn-secondary view-more" data-type="bosses">查看详情</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系我 -->
+        <section id="contact" class="section">
+            <h2 class="section-title"><i class="fas fa-envelope"></i> 联系我</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>关于博主</h3>
+                    <p>我是《重生细胞》的忠实玩家，游戏时间超过200小时，热衷于研究各种流派和速通技巧。这个博客记录了我的游戏心得和发现。</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-steam"></i> Steam</a>
+                        <a href="#"><i class="fab fa-discord"></i> Discord</a>
+                        <a href="#"><i class="fab fa-reddit"></i> Reddit</a>
+                        <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+                    </div>
+                    <div class="update-log">
+                        <h4><i class="fas fa-history"></i> 博客更新日志</h4>
+                        <ul>
+                            <li>2023.10.15 - 新增流派推荐模块</li>
+                            <li>2023.09.22 - 添加游戏图鉴功能</li>
+                            <li>2023.08.30 - 优化移动端显示效果</li>
+                            <li>2023.08.15 - 整合随机技巧与按钮</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>留言交流</h3>
+                    <form id="messageForm">
+                        <div class="form-group">
+                            <label for="name">姓名</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">邮箱</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">留言内容</label>
+                            <textarea id="message" rows="5" required placeholder="分享你的游戏心得或提问..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">发送留言</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>重生细胞个人博客 &copy; 2023 | 非官方粉丝网站 | 游戏版权归 Motion Twin 所有</p>
+            <p>本博客仅为个人游戏心得分享，不用于任何商业用途</p>
+            <div class="footer-links">
+                <a href="#home"><i class="fas fa-arrow-up"></i> 回到顶部</a>
+                <a href="#" id="themeToggle"><i class="fas fa-moon"></i> 切换主题</a>
+                <a href="#" id="resetStats"><i class="fas fa-redo"></i> 重置数据</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 模态框 -->
+    <div class="modal" id="detailModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modalTitle">详情</h2>
+            <div class="modal-body" id="modalBody">
+                <!-- 动态内容 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
